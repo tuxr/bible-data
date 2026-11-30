@@ -2,6 +2,7 @@
   "book" : "ACT",
   "chapter" : 8,
   "items" : [
+    {"heading":{"_1":[{"style":0,"text":"Saul Persecutes the Church"}],"level":2}},
     {"block":{"_0":{"flush":{}}}},
     {"verse":{"_0":{"number":1}}},
     {"text":{"_0":{"style":0,"text":"Σαῦλος","word":1}}},
@@ -19,8 +20,7 @@
     {"text":{"_0":{"style":0,"text":" "}}},
     {"text":{"_0":{"style":0,"text":"αὐτοῦ","word":7}}},
     {"text":{"_0":{"style":0,"text":"."}}},
-    {"heading":{"_1":[{"style":0,"text":"Saul Persecutes the Church"}],"level":2}},
-    {"block":{"_0":{"flush":{}}}},
+    {"block":{"_0":{"paragraph":{}}}},
     {"text":{"_0":{"style":0,"text":"Ἐγένετο","word":8}}},
     {"text":{"_0":{"style":0,"text":" "}}},
     {"text":{"_0":{"style":0,"text":"δὲ","word":9}}},

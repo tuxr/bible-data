@@ -1,13 +1,13 @@
 {
   "sources": {
     "bsb": {
-      "archive": "https://github.com/tuxr/bible-data/releases/download/source-archive/bsb_usfm-2026-10-02-f0c56438.zip",
-      "bytes": 1598038,
+      "archive": "https://github.com/tuxr/bible-data/releases/download/source-archive/bsb_usfm-2026-11-19-be31ef23.zip",
+      "bytes": 1647915,
       "file": "bsb_usfm.zip",
       "format": "usfm",
-      "revision": "2026-10-02",
-      "scriptureSha256": "0bf20107f064fcb96c1a01dda6c1c39f6f6de06cd8ceaef39f6ff9af52aa216e",
-      "sha256": "f0c56438eb89c98e8f62c5c00461e25cc35b098ad5b179bc350cede759ee5f87",
+      "revision": "2026-11-19",
+      "scriptureSha256": "f694913b9b29bf91d715ff2a0c3197d41d3c34068fb9aacb776491a82cf69e2c",
+      "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d",
       "url": "https://bereanbible.com/bsb_usfm.zip"
     },
     "byztxt": {
@@ -565,23 +565,23 @@
       "url": "https://github.com/STEPBible/STEPBible-Data/tree/be4191f0082aeedddb0eff0c02c966292b2bd641"
     },
     "tcgnt": {
-      "archive": "https://github.com/tuxr/bible-data/releases/download/source-archive/grctcgnt_usfx-2026-10-28-90ab404f.zip",
-      "bytes": 966437,
+      "archive": "https://github.com/tuxr/bible-data/releases/download/source-archive/grctcgnt_usfx-2026-11-25-2b8bfcde.zip",
+      "bytes": 995068,
       "file": "grctcgnt_usfx.zip",
       "format": "usfx",
-      "revision": "2026-10-28",
-      "scriptureSha256": "c01295c8ad64e525f7b6d423065f5c9a354826a3a51ebac4d5334521ab13f2f6",
-      "sha256": "90ab404f9cd2e6da8aa4dd67904860569d89727ad5e8c1cbd35ca7077a365b88",
+      "revision": "2026-11-25",
+      "scriptureSha256": "dce24b4e6b1618fdc7c5eaea881acab7f6ff02f000d92679483b80afca9ecc5f",
+      "sha256": "2b8bfcde52afa894e21eaf1405115e37cae7b2f7f708cf742480c0346c49aa1b",
       "url": "https://ebible.org/Scriptures/grctcgnt_usfx.zip"
     },
     "wlc": {
-      "archive": "https://github.com/tuxr/bible-data/releases/download/source-archive/hboWLC_usfx-2026-10-20-ee9a3f71.zip",
-      "bytes": 2201357,
+      "archive": "https://github.com/tuxr/bible-data/releases/download/source-archive/hboWLC_usfx-2026-10-30-7c7ed8d0.zip",
+      "bytes": 2201363,
       "file": "hboWLC_usfx.zip",
       "format": "usfx",
-      "revision": "2026-10-20",
+      "revision": "2026-10-30",
       "scriptureSha256": "cb4b589cb8b49fb1e8f7932c1f31f3d3470c5717b7e63107a0f30d714a80de1d",
-      "sha256": "ee9a3f713368636ff7417ed23abc1a724706c1e9b84d2d5d8044c8e7f60cf5f0",
+      "sha256": "7c7ed8d01c21ffe2093e477331dc2570b012a2d63f042fb05326e0812f9c6d1b",
       "url": "https://ebible.org/Scriptures/hboWLC_usfx.zip"
     }
   },
